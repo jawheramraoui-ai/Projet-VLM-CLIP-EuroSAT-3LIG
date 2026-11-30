@@ -1,0 +1,44 @@
+{
+  "zero-shot brut": {
+    "top1": 0.41,
+    "top5": 0.89
+  },
+  "zero-shot satellite": {
+    "top1": 0.37,
+    "top5": 0.85
+  },
+  "linear probe 1/classe": {
+    "top1": 0.455,
+    "top5": 0.92
+  },
+  "linear probe 5/classe": {
+    "top1": 0.79,
+    "top5": 0.935
+  },
+  "linear probe 10/classe": {
+    "top1": 0.83,
+    "top5": 0.965
+  },
+  "flou": {
+    "0.0": {
+      "zero_shot_top1": 0.37,
+      "probe_top1": 0.83
+    },
+    "1.0": {
+      "zero_shot_top1": 0.22,
+      "probe_top1": 0.415
+    },
+    "2.0": {
+      "zero_shot_top1": 0.1,
+      "probe_top1": 0.14
+    },
+    "3.0": {
+      "zero_shot_top1": 0.08,
+      "probe_top1": 0.125
+    }
+  },
+  "zero-shot enrichi": {
+    "top1": 0.435,
+    "top5": 0.875
+  }
+}
